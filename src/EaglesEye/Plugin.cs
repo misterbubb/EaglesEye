@@ -118,7 +118,7 @@ namespace MrBub.EaglesEye
             }
 
             // Zoom behavior
-            if (Input.GetKey(holdKey.Value))
+            if (Input.GetKey(holdKey.Value) && !GUIManager.instance.windowBlockingInput)
             {
                 if (!isZooming)
                 {
